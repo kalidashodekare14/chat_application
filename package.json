@@ -1,0 +1,33 @@
+{
+  "name": "chat_application",
+  "version": "1.0.0",
+  "description": "kalidash - Node.js Chat Application ",
+  "homepage": "https://github.com/kalidashodekare14/chat_application#readme",
+  "bugs": {
+    "url": "https://github.com/kalidashodekare14/chat_application/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalidashodekare14/chat_application.git"
+  },
+  "license": "ISC",
+  "author": "kalidash",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development nodemon app.js",
+    "prod": "cross-env NODE_ENV=production node app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "http-errors": "^2.0.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.4.1",
+    "multer": "^2.1.1"
+  }
+}
