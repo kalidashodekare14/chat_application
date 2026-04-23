@@ -5,7 +5,7 @@ function notFoundHandler(req, res, next) {
 }
 
 // default error handler
-function errorHandler(err, mreq, res, next) {
+function errorHandler(err, req, res, next) {
   res.locals.error =
     process.env.NODE_ENV === "development" ? err : { message: error.message };
 
